@@ -1,6 +1,6 @@
 name: apiverve_reversetext
 description: "Reverse Text transforms text by reversing characters, words, or lines with multiple reversal modes for different use cases."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/reversetext?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/reversetext-api/tree/main/dart
 
